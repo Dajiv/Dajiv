@@ -54,6 +54,7 @@ I enjoy learning new technologies, solving problems, and turning ideas into work
 
 - **Portfolio:** https://dajiv.github.io/Portfolio/
 - **GitHub:** https://github.com/Dajiv
+- **Linkedin:** www.linkedin.com/in/dajiv-uthayakumar-525709392
 
 ---
 
