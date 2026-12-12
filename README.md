@@ -1,16 +1,60 @@
-## Hi there 👋
+# Hi, I'm Dajiv 👋
 
-<!--
-**Dajiv/Dajiv** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Full-Stack Software Developer | Aspiring Software Engineer
 
-Here are some ideas to get you started:
+I'm a software developer from **Jaffna, Sri Lanka**, interested in building practical, user-focused software solutions.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I enjoy learning new technologies, solving problems, and turning ideas into working applications. My long-term goal is to become a professional Software Engineer and explore emerging technologies.
+
+---
+
+### 🛠️ Technical Skills
+
+**Frontend**
+- HTML, CSS, JavaScript
+- React.js
+
+**Backend**
+- PHP, Laravel
+- Python, Django
+- Java
+
+**Database**
+- MySQL
+- SQLite
+
+**Tools**
+- Git & GitHub
+- VS Code
+
+
+---
+
+### 🚀 Featured Projects
+
+| Project | Description | Technologies |
+|---|---|---|
+| [D-Tech CMS](https://github.com/Dajiv/Content_Managment_System) | Content and assignment management system | React, Laravel, MySQL |
+| [LAW](https://github.com/Dajiv/LAW) | Sri Lankan legal information platform | React, Laravel, MySQL |
+| [D-Mart](https://github.com/Dajiv/D-Mart) | Multi-vendor e-commerce application | Django, Python, SQLite |
+| [Portfolio](https://dajiv.github.io/Portfolio/) | My personal developer portfolio | HTML, CSS, JavaScript |
+
+---
+
+### 🎯 Current Focus
+
+- Improving full-stack software development skills
+- Building real-world applications
+- Strengthening problem-solving and programming fundamentals
+- Learning software engineering best practices
+
+---
+
+### 🌐 Connect With Me
+
+- **Portfolio:** https://dajiv.github.io/Portfolio/
+- **GitHub:** https://github.com/Dajiv
+
+---
+
+*Always learning. Always building. Always improving.*
